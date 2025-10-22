@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdulfaisal's Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Roboto Mono font for the terminal feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Apply the monospace font as the default */
+        body {
+            font-family: 'Roboto Mono', monospace;
+        }
+        
+        /* Custom scrollbar for the terminal window */
+        .terminal-content::-webkit-scrollbar {
+            width: 8px;
+        }
+        .terminal-content::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        .terminal-content::-webkit-scrollbar-thumb {
+            background-color: #3f3f46; /* zinc-700 */
+            border-radius: 4px;
+        }
+        .terminal-content::-webkit-scrollbar-thumb:hover {
+            background-color: #52525b; /* zinc-600 */
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-300 min-h-screen p-4 md:p-8 flex items-center justify-center">
+
+    <!-- Terminal Window -->
+    <div class="w-full max-w-6xl mx-auto bg-black rounded-lg shadow-2xl border border-gray-700 overflow-hidden" style="max-height: 90vh;">
+        
+        <!-- Window Title Bar -->
+        <div class="bg-gray-800 p-3 flex items-center border-b border-gray-700">
+            <!-- Window buttons -->
+            <div class="flex space-x-2">
+                <span class="w-3 h-3 bg-red-500 rounded-full block"></span>
+                <span class="w-3 h-3 bg-yellow-500 rounded-full block"></span>
+                <span class="w-3 h-3 bg-green-500 rounded-full block"></span>
+            </div>
+            <!-- Window title -->
+            <span class="ml-4 text-sm text-gray-200 font-medium">faisal@portfolio: /home/abdulfaisal/certifications</span>
+        </div>
+
+        <!-- Terminal Content Area -->
+        <div class="p-4 md:p-6 terminal-content overflow-y-auto" style="height: calc(90vh - 49px);">
+            
+            <!-- Initial Prompt -->
+            <div class="mb-4">
+                <span class="text-green-400">faisal@portfolio</span>
+                <span class="text-gray-300">:</span>
+                <span class="text-blue-400">~/certifications</span>
+                <span class="text-gray-300">$ </span>
+                <span class="text-gray-100">ls -l --sort=priority</span>
+            </div>
+
+            <!-- Certifications Header -->
+            <div class="mb-6">
+                <h1 class="text-xl md:text-2xl font-bold text-green-400">[ Licenses & Certifications ]</h1>
+                <!--<p class="text-sm text-gray-400">Total items: 19</p> -->
+            </div>
+
+            <!-- Certifications Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+                
+                
+
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-green-500 transition-colors duration-200">
+                    <h3 class="font-bold text-green-400">SOC Level 1 Certificate</h3>
+                    <p class="text-sm text-gray-400">Issuer: TryHackMe</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Oct 2025 · Expires: Oct 2028</p>
+                    <p class="text-xs text-gray-500 mt-1">ID: THM-CMMX5I9WOQ</p>
+                    <a href="https://tryhackme.com/certificate/THM-CMMX5I9WOQ" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+                
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-green-500 transition-colors duration-200">
+                    <h3 class="font-bold text-green-400">DevSecOps Certificate</h3>
+                    <p class="text-sm text-gray-400">Issuer: TryHackMe</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Aug 2025 · Expires: Aug 2028</p>
+                    <p class="text-xs text-gray-500 mt-1">ID: THM-3P9UFCJMWC</p>
+                    <a href="https://tryhackme.com/certificate/THM-3P9UFCJMWC" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+                
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-green-500 transition-colors duration-200">
+                    <h3 class="font-bold text-green-400">Jr Penetration Tester Certificate</h3>
+                    <p class="text-sm text-gray-400">Issuer: TryHackMe</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Aug 2025 · Expires: Aug 2028</p>
+                    <p class="text-xs text-gray-500 mt-1">ID: THM-0EAWLWCNUR</p>
+                    <a href="https://tryhackme.com/certificate/THM-0EAWLWCNUR" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+                
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-green-500 transition-colors duration-200">
+                    <h3 class="font-bold text-green-400">Google Security Operations - Deep Dive</h3>
+                    <p class="text-sm text-gray-400">Issuer: Google</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Aug 2025</p>
+                    <p class="text-xs text-gray-500 mt-1">ID: 17485847</p>
+                    <a href="https://www.skills.google/public_profiles/a103f3ba-e20c-4ad8-8ce3-6aeacc6e5982/badges/17485847" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+                
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-green-500 transition-colors duration-200">
+                    <h3 class="font-bold text-green-400">SecOps on GDC (Tier 1/2)</h3>
+                    <p class="text-sm text-gray-400">Issuer: Google</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Aug 2025</p>
+                    <p class="text-xs text-gray-500 mt-1">ID: 17369277</p>
+                    <a href="https://www.skills.google/public_profiles/a103f3ba-e20c-4ad8-8ce3-6aeacc6e5982/badges/17369277" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+                
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-green-500 transition-colors duration-200">
+                    <h3 class="font-bold text-green-400">Google Cybersecurity Certificate</h3>
+                    <p class="text-sm text-gray-400">Issuer: Coursera</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Aug 2024</p>
+                    <a href="https://coursera.org/share/27d2045e5bc8c5af5e2409af39151c32" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+                
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-green-500 transition-colors duration-200">
+                    <h3 class="font-bold text-green-400">Cybersecurity Certificate Course One</h3>
+                    <p class="text-sm text-gray-400">Issuer: Google</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: May 2025</p>
+                    <p class="text-xs text-gray-500 mt-1">ID: 15924439</p>
+                    <a href="https://www.skills.google/public_profiles/a103f3ba-e20c-4ad8-8ce3-6aeacc6e5982/badges/15924439" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-green-500 transition-colors duration-200">
+                    <h3 class="font-bold text-green-400">Cybersecurity Certificate Course Two</h3>
+                    <p class="text-sm text-gray-400">Issuer: Google</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: May 2025</p>
+                    <p class="text-xs text-gray-500 mt-1">ID: 15946178</p>
+                    <a href="https://www.skills.google/public_profiles/a103f3ba-e20c-4ad8-8ce3-6aeacc6e5982/badges/15946178" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+                
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-green-500 transition-colors duration-200">
+                    <h3 class="font-bold text-green-400">Ethical Hacker</h3>
+                    <p class="text-sm text-gray-400">Issuer: Cisco</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Jan 2025</p>
+                    <a href="https://www.credly.com/badges/01ebd402-5d66-45e0-aebb-44bc066b9062" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+                
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-green-500 transition-colors duration-200">
+                    <h3 class="font-bold text-green-400">CyberOps Associate</h3>
+                    <p class="text-sm text-gray-400">Issuer: Cisco</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Jul 2024</p>
+                    <a href="https://www.credly.com/badges/157e0e4a-21a6-4f2b-9dee-dfddcd865866" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+                
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-green-500 transition-colors duration-200">
+                    <h3 class="font-bold text-green-400">Tata - Cybersecurity Analyst Sim</h3>
+                    <p class="text-sm text-gray-400">Issuer: Forage</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Apr 2024</p>
+                    <p class="text-xs text-gray-500 mt-1">ID: aJXTDLLB5KkYoGSzs</p>
+                    <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/Tata/gmf3ypEXBj2wvfQWC_Tata%20Group_uQSpLRNQbYSx9ekWs_1713619852153_completion_certificate.pdf" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-green-500 transition-colors duration-200">
+                    <h3 class="font-bold text-green-400">Fortinet Certified Associate</h3>
+                    <p class="text-sm text-gray-400">Issuer: Fortinet</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Dec 2023 · Expires: Dec 2025</p>
+                    <a href="https://www.credly.com/badges/583f3044-6274-44af-b7c0-b791ff84fa29" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+                
+                 <!--<div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-green-500 transition-colors duration-200">
+                    <h3 class="font-bold text-green-400">Intro to the Threat Landscape 2.0</h3>
+                    <p class="text-sm text-gray-400">Issuer: Fortinet</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: (Date not specified)</p>
+                    <a href="#" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div> -->
+
+                
+                
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-blue-500 transition-colors duration-200">
+                    <h3 class="font-bold text-blue-300">Develop your Google Cloud Network</h3>
+                    <p class="text-sm text-gray-400">Issuer: Google</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Sep 2025</p>
+                    <p class="text-xs text-gray-500 mt-1">ID: 18215618</p>
+                    <a href="https://www.skills.google/public_profiles/a103f3ba-e20c-4ad8-8ce3-6aeacc6e5982/badges/18215618" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-blue-500 transition-colors duration-200">
+                    <h3 class="font-bold text-blue-300">Elastic Google Cloud Infrastructure</h3>
+                    <p class="text-sm text-gray-400">Issuer: Google</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Sep 2025</p>
+                    <p class="text-xs text-gray-500 mt-1">ID: 18273123</p>
+                    <a href="https://www.skills.google/public_profiles/a103f3ba-e20c-4ad8-8ce3-6aeacc6e5982/badges/18273123" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-blue-500 transition-colors duration-200">
+                    <h3 class="font-bold text-blue-300">Getting Started with GKE</h3>
+                    <p class="text-sm text-gray-400">Issuer: Google</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Sep 2025</p>
+                    <p class="text-xs text-gray-500 mt-1">ID: 18236684</p>
+                    <a href="https://www.skills.google/public_profiles/a103f3ba-e20c-4ad8-8ce3-6aeacc6e5982/badges/18236684" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-blue-500 transition-colors duration-200">
+                    <h3 class="font-bold text-blue-300">Google Cloud Engineering Certificate</h3>
+                    <p class="text-sm text-gray-400">Issuer: Google</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Sep 2025</p>
+                    <a href="https://www.credly.com/badges/2a1f09c7-b452-4fad-b45a-0a88595e86cd" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+
+                <!-- === 
+                
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-gray-600 transition-colors duration-200">
+                    <h3 class="font-bold text-gray-400">Working in a Digital World: Pro Skills</h3>
+                    <p class="text-sm text-gray-400">Issuer: IBM</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Jul 2024</p>
+                    <a href="#" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div>
+
+                <div class="bg-gray-900 border border-gray-800 rounded p-4 hover:border-gray-600 transition-colors duration-200">
+                    <h3 class="font-bold text-gray-400">Job Application Essentials</h3>
+                    <p class="text-sm text-gray-400">Issuer: IBM</p>
+                    <p class="text-xs text-gray-500 mt-1">Issued: Jun 2024</p>
+                    <a href="#" class="text-blue-400 hover:underline text-sm mt-2 inline-block">[ Show Credential ]</a>
+                </div> -->
+
+            </div>
+            
+            <!-- Training & Developments Section -->
+            <div class="mt-8 pt-6 border-t border-gray-800">
+                <div class="mb-2">
+                    <span class="text-green-400">faisal@portfolio</span>
+                    <span class="text-gray-300">:</span>
+                    <span class="text-blue-400">~/certifications</span>
+                    <span class="text-gray-300">$ </span>
+                    <span class="text-gray-100">cat training.log</span>
+                </div>
+                <div class="pl-2">
+                    <h2 class="text-lg font-bold text-green-400 mb-2">[ Training & Developments ]</h2>
+                    <ul class="list-none pl-2">
+                        <li class="mb-1"><span class="text-gray-400">• Jul – Sep 2024:</span> Ethical Hacking Virtual Internship</li>
+                        <li class="mb-1"><span class="text-gray-400">• Apr – Jun 2024:</span> Palo Alto Cybersecurity Virtual Internship</li>
+                        <li class="mb-1"><span class="text-gray-400">• Jan – Mar 2024:</span> Juniper Networking Cloud Virtual Internship</li>
+                        <li class="mb-1"><span class="text-gray-400">• Sep – Nov 2023:</span> Fortinet Network Security Virtual Internship</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Credly Link Section -->
+            <div class="mt-8 pt-6 border-t border-gray-800">
+                <div class="mb-2">
+                    <span class="text-green-400">faisal@portfolio</span>
+                    <span class="text-gray-300">:</span>
+                    <span class="text-blue-400">~/certifications</span>
+                    <span class="text-gray-300">$ </span>
+                    <span class="text-gray-100">cat credly.profile</span>
+                </div>
+                <div class="pl-2">
+                    <p class="text-gray-300"># All public badges available at:</p>
+                    <a href="https://www.credly.com/users/abdulfaisal.1/badges#credly" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:underline">
+                        https://www.credly.com/users/abdulfaisal.1/badges#credly
+                    </a>
+                </div>
+            </div>
+
+            <!-- Final Prompt -->
+            <div class="mt-6">
+                <span class="text-green-400">faisal@portfolio</span>
+                <span class="text-gray-300">:</span>
+                <span class="text-blue-400">~/certifications</span>
+                <span class="text-gray-300">$ </span>
+                <span class="text-gray-100 animate-pulse">_</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+
+
